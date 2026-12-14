@@ -97,7 +97,7 @@
     "js-yaml": "^4.2.0",
     "markdown-it": "^14.2.0",
     "qs": "^6.15.2",
-    "serialize-javascript": "^7.0.6",
+    "serialize-javascript": "^7.1.5",
     "tmp": "^0.2.7",
     "undici": "^7.28.0"
   },
